@@ -1,5 +1,10 @@
 # 1 de diciembre
 
 - Delimitar y redactar de manera clara la pregunta de investigación
+  Pregunta Central: ¿Con cuánta anticipación de tiempo de 30, 60 o 90 días y precisión es posible alertar sobre caídas a niveles críticos en los embalses de energía de Colombia entre 2015 al   2026 al combinar el comportamiento de las lluvias, el uso de plantas térmicas, el fenómeno de El Niño y el consumo eléctrico nacional, en comparación con observar únicamente el nivel actual de los embalses?
 - Proponer formas de realizar dicha pregunta con base ne los datos que se tienen
+  Explicación de forma general: Los embalses de Colombia son como un gran tanque de agua, el sube cuando llueve y entra agua de los ríos que son los aportes de XM, baja cuando el país gasta eléctricidad, tiene un prognóstico lejano que avisa sin viene tiempos críticos de sequía como el fenómeno del Niño y cuenta con un generador de emergencia (plantas térmicas) que el país enciende cuando quiere ahorrar agua.
+Para responder a este pregunta lo haremos con dos formas que es predecir a que porcentajeva a llegar el embalse y calcular la probabilidad de cruzar esa línea de emegencia.
+
+Con la base del 2015 al 2026. Primero, como un embalse no se va a secar en un día vamos a resumir las variables en ventanas de los últimos 15, 30 y 90 días y ver cuánta agua viene entrando por los ríos según en los datos de XM, cuanto están respaldando o apoyando a las plantas térmicas, como viene el Niño y que tan alta está la demanda eléctica frente al último año. Y con eso hacemos dos cosas a 30, 60 y 90 días: primero es proyectar el porcentaje de llenado futuro (por ejemplo si hoy está en 65% pero con el ritmo actual en 60 días bajará a 50%), segundo es estimar la probabilidad de caer por debajo del umbral crítico que es el 53,7% para tener una alerta temprana. (dado eso, vamos a comparar con un modelo básico que solo el nivel actual del embalse contra los modelos que agregan clima, los datos de XM y la demanda eléctrica, evaluando hacia adelante en años que el modelo que no haya visto).
 - Buscar en la literatura trabajos parecidos a planteado en la pregunta de investigación
